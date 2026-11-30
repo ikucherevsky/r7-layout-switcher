@@ -1,0 +1,15 @@
+﻿{
+  "name": "Автораскладка",
+  "guid": "asc.{66210DF1-B3B3-4CE8-83E1-90E41965983E}",
+  "version": "0.9.3",
+  "variations": [{
+    "description": "Автоматическое исправление русской и английской раскладки",
+    "url": "index.html",
+    "EditorsSupport": ["word", "cell", "slide"],
+    "isSystem": true,
+    "isVisual": false,
+    "isViewer": false,
+    "initDataType": "none",
+    "buttons": []
+  }]
+}

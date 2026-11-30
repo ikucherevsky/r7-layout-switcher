@@ -1,0 +1,7 @@
+qa-*/
+__pycache__/
+*.tmp
+*.log
+plugin/dictionary.js
+plugin/plugins.js
+docs/rendered/
